@@ -1,3 +1,5 @@
+![Furkan Akkurt - Senior Software Engineer at Turbo Law](icons/banner.svg)
+
 # Hi there 👋, I'm Furkan Akkurt
 
 
@@ -7,7 +9,8 @@
 <picture> <img align="right" src="icons/giphy.webp" width = 250px></picture>
 
 ### 🚀 Currently
-- **Software Engineer** at [Garanti BBVA Teknoloji](https://www.garantibbvateknoloji.com.tr/) - Developing an internal Java framework.
+- **Senior Software Engineer** at [Turbo Law](https://turbolaw.ai/) - Building backend and platform services for an AI-native litigation platform.
+- **Previously:** Software Engineer at [Garanti BBVA Teknoloji](https://www.garantibbvateknoloji.com.tr/) - Developed an internal Java framework.
 - **Previously:** Cloud DevOps Engineer at [Lyrebird Studio](https://lyrebirdstudio.net) - Built GenAI infrastructure serving millions of requests on a daily basis.
 
 ### 💻 What I Do
@@ -31,4 +34,4 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/furkan-akkurt-9a1056158/)
 
 ---
-*Last updated: September 2025*
+*Last updated: December 2026*
