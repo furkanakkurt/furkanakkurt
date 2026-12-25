@@ -1,36 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 150" role="img" aria-labelledby="t">
   <title id="t">Furkan Akkurt - Senior Software Engineer at Turbo Law</title>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b0c2b"/>
-      <stop offset="1" stop-color="#101f47"/>
-    </linearGradient>
-    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#ff5c30" stop-opacity="0.32"/>
-      <stop offset="1" stop-color="#ff5c30" stop-opacity="0"/>
-    </radialGradient>
-    <clipPath id="card"><rect width="1200" height="320" rx="20"/></clipPath>
-  </defs>
-  <g clip-path="url(#card)">
-    <rect width="1200" height="320" fill="url(#bg)"/>
-    <circle cx="985" cy="160" r="250" fill="url(#glow)"/>
-    <g stroke="#8baff5" stroke-opacity="0.45" stroke-width="2" fill="none">
-      <path d="M985 160 L872 84 M985 160 L856 214 M985 160 L1002 50 M985 160 L1104 98 M985 160 L1098 232 M985 160 L976 272"/>
-      <path d="M872 84 L1002 50 L1104 98 M856 214 L976 272 L1098 232"/>
-    </g>
-    <g fill="#101f47" stroke="#8baff5" stroke-width="2.5">
-      <circle cx="872" cy="84" r="11"/>
-      <circle cx="856" cy="214" r="14"/>
-      <circle cx="1002" cy="50" r="9"/>
-      <circle cx="1104" cy="98" r="14"/>
-      <circle cx="1098" cy="232" r="11"/>
-      <circle cx="976" cy="272" r="9"/>
-    </g>
-    <circle cx="985" cy="160" r="24" fill="#ff5c30"/>
-    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
-      <text x="72" y="142" font-size="68" font-weight="700" fill="#ffffff" letter-spacing="-1.5">Furkan Akkurt</text>
-      <text x="74" y="196" font-size="30" font-weight="500" fill="#dbe0eb">Senior Software Engineer at <tspan font-weight="700" fill="#ff8a5c">Turbo Law</tspan></text>
-      <text x="74" y="244" font-size="22" fill="#a9b8d8">Backend, platform and cloud infrastructure</text>
-    </g>
+  <rect width="1000" height="150" rx="14" fill="#000C33"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="48" y="74" font-size="44" font-weight="700" fill="#ffffff" letter-spacing="-1">Furkan Akkurt</text>
+    <text x="49" y="109" font-size="22" fill="#c9d3ea">Senior Software Engineer at Turbo Law</text>
   </g>
+  <!-- Turbo Law logotype, "Primary Inverse" variant, from https://turbolaw.ai/media-kit -->
+  <svg x="722" y="56" width="230" height="37.66" viewBox="0 0 1032 169" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g clip-path="url(#clip0_374_17)">
+  <path d="M127.672 3.05176e-05L28.4512 169H10.1589L109.379 3.05176e-05H127.672Z" fill="#FF6C22"/>
+  <path d="M65.4407 0L13.6179 88.4629L0 80.4747L47.1485 0H65.4407Z" fill="#FF6C22"/>
+  <path d="M96.5409 3.05176e-05L44.7492 88.4629L31.1313 80.4747L78.2487 3.05176e-05H96.5409Z" fill="#FF6C22"/>
+  <path d="M137.893 88.4318L90.7136 169H72.4214L124.275 80.4124L137.893 88.4318Z" fill="#FF6C22"/>
+  <path d="M106.793 88.4317L59.5818 169H41.2896L93.1747 80.4435L106.793 88.4317Z" fill="#FF6C22"/>
+  <path d="M243.066 53.6395V33.513H220.66V12.4817H195.886V33.513H178.591V53.6395H195.886V120.541C195.886 145.816 206.606 154.678 226.238 154.678C232.782 154.678 238.142 153.991 243.035 152.805V132.679C227.173 133.615 220.629 131.992 220.629 118.419V53.6395H243.066Z" fill="white"/>
+  <path d="M359.145 33.513V153.024H334.62V137.578H334.153C327.827 146.939 315.455 156.3 294.919 156.3C272.732 156.3 255.219 143.444 255.219 116.078V33.513H279.993V109.058C279.993 125.19 286.755 135.487 303.583 135.487C322.498 135.487 334.651 124.035 334.651 106.249V33.513H359.145Z" fill="white"/>
+  <path d="M445.339 31.4224V54.5756H444.872C421.282 50.6128 402.367 66.4955 402.367 91.989V153.024H377.842V33.5131H402.367V55.9798H402.834C409.16 41.002 418.945 30.7359 434.588 30.7359C438.795 30.7047 441.818 30.9543 445.339 31.4224Z" fill="white"/>
+  <path d="M517.729 30.2678C499.281 30.2678 487.595 38.9113 481.301 48.0228H480.833V12.4817H456.309V153.024H480.833V139.232H481.301C487.627 147.407 499.281 156.55 517.729 156.55C548.331 156.55 570.986 132.71 570.986 93.3932C570.986 54.0764 548.331 30.2678 517.729 30.2678ZM513.522 136.423C493.423 136.423 481.051 119.854 481.051 93.3932C481.051 66.9324 493.423 50.3631 513.522 50.3631C534.993 50.3631 546.461 70.0215 546.461 93.3932C546.461 116.765 535.024 136.423 513.522 136.423Z" fill="white"/>
+  <path d="M637.081 156.55C599.718 156.55 577.063 130.588 577.063 93.3933C577.063 56.1983 599.718 30.2367 637.081 30.2367C674.445 30.2367 697.1 56.1983 697.1 93.3933C697.131 130.588 674.476 156.55 637.081 156.55ZM637.081 136.423C660.422 136.423 672.575 117.951 672.575 93.3933C672.575 68.8359 660.422 50.3632 637.081 50.3632C613.741 50.3632 601.587 68.6175 601.587 93.3933C601.587 118.169 613.741 136.423 637.081 136.423Z" fill="white"/>
+  <path d="M709.938 12.4817V153.024H734.712V12.4817H709.938Z" fill="white"/>
+  <path d="M804.547 49.6455C784.915 49.6455 777.685 55.7303 776.501 71.1762H752.693C753.846 48.2725 768.586 30.2367 804.547 30.2367C830.942 30.2367 850.574 40.2844 850.574 72.0811V128.903C850.574 137.328 852.443 141.759 862.01 140.823V152.525C856.401 154.615 852.443 155.083 847.769 155.083C834.681 155.083 828.604 150.403 826.298 138.701H825.8C818.321 149.217 804.796 156.456 786.317 156.456C762.042 156.456 747.084 142.415 747.084 122.319C747.084 96.1392 766.467 87.9326 796.383 82.0975C814.831 78.5715 826.049 76.2624 826.049 64.8106C826.049 56.1983 820.907 49.6455 804.547 49.6455ZM826.049 107.653V89.6488C822.091 92.4572 812.493 95.2655 801.057 97.6058C780.739 102.037 771.858 107.903 771.858 120.073C771.858 131.056 778.402 137.141 791.708 137.141C812.026 137.11 826.049 127.062 826.049 107.653Z" fill="white"/>
+  <path d="M883.948 33.513L908.223 124.254H908.691L932.966 33.513H957.023L981.548 124.254H982.016L1006.07 33.513H1032L995.571 153.024H970.797L945.119 61.8149H944.652L919.192 153.024H894.668L857.99 33.513H883.948Z" fill="white"/>
+  </g>
+  <defs>
+  <clipPath id="clip0_374_17">
+  <rect width="1032" height="169" fill="white"/>
+  </clipPath>
+  </defs>
+  </svg>
 </svg>
