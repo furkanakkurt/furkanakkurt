@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-labelledby="t">
+  <title id="t">Furkan Akkurt - Senior Software Engineer at Turbo Law</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0c2b"/>
+      <stop offset="1" stop-color="#101f47"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff5c30" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#ff5c30" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card"><rect width="1200" height="320" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <circle cx="985" cy="160" r="250" fill="url(#glow)"/>
+    <g stroke="#8baff5" stroke-opacity="0.45" stroke-width="2" fill="none">
+      <path d="M985 160 L872 84 M985 160 L856 214 M985 160 L1002 50 M985 160 L1104 98 M985 160 L1098 232 M985 160 L976 272"/>
+      <path d="M872 84 L1002 50 L1104 98 M856 214 L976 272 L1098 232"/>
+    </g>
+    <g fill="#101f47" stroke="#8baff5" stroke-width="2.5">
+      <circle cx="872" cy="84" r="11"/>
+      <circle cx="856" cy="214" r="14"/>
+      <circle cx="1002" cy="50" r="9"/>
+      <circle cx="1104" cy="98" r="14"/>
+      <circle cx="1098" cy="232" r="11"/>
+      <circle cx="976" cy="272" r="9"/>
+    </g>
+    <circle cx="985" cy="160" r="24" fill="#ff5c30"/>
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+      <text x="72" y="142" font-size="68" font-weight="700" fill="#ffffff" letter-spacing="-1.5">Furkan Akkurt</text>
+      <text x="74" y="196" font-size="30" font-weight="500" fill="#dbe0eb">Senior Software Engineer at <tspan font-weight="700" fill="#ff8a5c">Turbo Law</tspan></text>
+      <text x="74" y="244" font-size="22" fill="#a9b8d8">Backend, platform and cloud infrastructure</text>
+    </g>
+  </g>
+</svg>
